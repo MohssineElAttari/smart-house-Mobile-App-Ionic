@@ -1,31 +1,30 @@
-# smart-house-Mobile-App-Ionic
-Création d’une application mobile cross-plateforme de gestion d’objets connectés d’une maison intelligente.
+# Smart House — Ionic mobile app
 
+Mobile client of the Smart House project: sign in, then browse floors and rooms and control their devices.
 
-Contexte du projet
-Suite à la dernière partie :
+![Ionic](https://img.shields.io/badge/Ionic-6-3880FF) ![Angular](https://img.shields.io/badge/Angular-13-DD0031) ![Capacitor](https://img.shields.io/badge/Capacitor-native-119EFF)
 
-​
+Built with Ionic 6, Angular 13 and Capacitor; it calls the Spring Boot API (`/device`, `/floor`, `/room` endpoints) and protects routes with guards and an HTTP interceptor.
 
-Brief “Smart House - Microservices” :
+## The Smart House project
 
-https://github.com/MohssineElAttari/smarthouse-microservice
+| Repository | Role |
+|---|---|
+| [smartHousePartieServer](https://github.com/MohssineElAttari/smartHousePartieServer) | Spring Boot REST API (MongoDB, Spring Security) |
+| [Smart_House_Angular_final](https://github.com/MohssineElAttari/Smart_House_Angular_final) | Angular web dashboard — [live demo](https://smarthouse.m-elattari.com) |
+| [smart-house-Mobile-App-Ionic](https://github.com/MohssineElAttari/smart-house-Mobile-App-Ionic) | Ionic / Angular mobile app |
+| [smarthouse-microservice](https://github.com/MohssineElAttari/smarthouse-microservice) | Spring Cloud microservices version |
 
-​
+Case study: [https://m-elattari.com/en/projects/smart-home/](https://m-elattari.com/en/projects/smart-home/)
 
-Vous êtes amené aujourd’hui à consommer la totalité des ressources des micro-services de l’application de gestion d’objets connectés d’une maison intelligente en une application mobile, tout en respectant les normes suivantes :
+## Run locally
 
-​
+```bash
+npm ci
+npx ionic serve
+```
 
-Fonctionnalités de l’application :
+## Author
 
-Login
-Register
-Gestion des objets connectés
-Energy Consumption
-Weather Forcast
-​
-
-Choix de la technologie :
-
-Ionic ou Kotlin.
+**Mohssine Elattari** — Full Stack Java (Spring Boot) & Angular developer, Casablanca.
+[Portfolio](https://m-elattari.com/en/) · [LinkedIn](https://www.linkedin.com/in/mohssine-elattari-6b3876231/) · contact@m-elattari.com
